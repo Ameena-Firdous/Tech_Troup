@@ -1,0 +1,145 @@
+/* Reset & Base */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #e0f8e0, #b0eac0);
+  color: #333;
+}
+
+/* Header & Nav */
+header {
+  background: linear-gradient(to right, #4caf50, #81c784);
+  padding: 20px;
+  text-align: center;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+header h1 { font-size: 2.5em; }
+nav { margin-top: 10px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+nav a:hover { color: #c8facc; }
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 40px 20px;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+  color: #4caf50;
+}
+.hero p {
+  max-width: 650px;
+  font-size: 1.1em;
+  line-height: 1.5;
+}
+
+/* Intro Text */
+.intro-text {
+  max-width: 700px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  animation: fadeIn 1.2s ease-in-out;
+  color: #555;
+  line-height: 1.6;
+}
+.intro-text h2 {
+  color: #4caf50;
+  margin-bottom: 15px;
+}
+
+/* Cards Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 40px 20px;
+}
+.card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s ease;
+}
+.card:hover img {
+  transform: scale(1.05);
+}
+.card h3 {
+  margin: 15px 0 10px;
+  color: #4caf50;
+}
+
+/* Call to Action */
+.cta {
+  background: linear-gradient(to right, #4caf50, #81c784);
+  text-align: center;
+  padding: 50px 20px;
+  margin: 40px 20px;
+  border-radius: 15px;
+  color: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+.cta h2 {
+  margin-bottom: 15px;
+  font-size: 2em;
+}
+.cta button {
+  padding: 12px 25px;
+  border: none;
+  background: white;
+  color: #4caf50;
+  font-weight: bold;
+  font-size: 1em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.cta button:hover {
+  background: #222;
+  color: white;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #4caf50;
+  color: white;
+  font-size: 0.9em;
+}
+
+/* Fade In Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
